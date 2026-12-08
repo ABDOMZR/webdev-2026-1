@@ -1,0 +1,11 @@
+/	
+/api/vehicles	
+/api/vehicles?status=available&minSeats=5	
+/api/vehicles/maintenance-due	
+/api/vehicles/999	
+/api/trips	
+/api/trips?from=Casablanca&to=Rabat	
+/api/trips?seats=2	
+/api/trips/1	
+/api/stats/fleet	
+/nothing
